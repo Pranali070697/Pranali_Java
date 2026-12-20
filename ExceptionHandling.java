@@ -5,7 +5,7 @@ class ExceptionHandling {
         try{
         System.out.println(marks[8]);
         }catch(Exception e){
-            //catch block
+            //catch block and test
         }
     System.out.println("rest of the code...");
         }
